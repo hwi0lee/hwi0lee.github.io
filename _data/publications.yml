@@ -1,9 +1,8 @@
 main:
   - title: "How Learning Governs Unlearning across the Memorization–Generalization Spectrum"
     authors: <strong>Hwiyeong Lee</strong>, Hyelim Lim, Ingyu Bang, Hoki Kim, Taeuk Kim
-    conference_short: New
-    badge_class: badge-new
-    conference: arXiv preprint, 2026.
+    conference_short: ICLR
+    conference: International Conference on Learning Representations (ICLR), 2027.
     pdf: https://arxiv.org/pdf/2610.08577
     bibtex: https://arxiv.org/bibtex/2610.08577
     image: ./assets/img/gen-mem.png
